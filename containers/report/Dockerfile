@@ -1,4 +1,4 @@
-FROM continuumio/miniconda3@sha256:a2e6aa4cd0b6dd696ae9e3e5732943250a977ab3a42b2fe5fb7ef0c19d2d9f16
+FROM continuumio/miniconda3@sha256:08e13ed38d9807f7bf2093ed0ba6403343bce05e83df6b6866d9223060bd4e6f
 
 LABEL name="quay.io/lifebitaiorg/report" \
       description="Docker image with all packages to make reports" \
